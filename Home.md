@@ -6,5 +6,5 @@ Instructions
  - Right - Next Station
  - Up - Increase Volume
  - Down - Decrease Volume
- - Select - Shutdown device in 10 seconds
+ - Select - Shutdown in 5 seconds
 
